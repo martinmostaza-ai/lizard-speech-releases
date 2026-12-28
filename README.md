@@ -1,3 +1,3 @@
 Lizard Speech releases
 
-Última de Android: android-v0.3.1 (2026-11-17T17:26:52Z)
+Última de Android: android-v0.3.2 (2026-12-28T19:01:54Z)
